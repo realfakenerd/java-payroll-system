@@ -1,0 +1,12 @@
+target/
+*.class
+*.txt
+!README.md
+funcionarios.csv
+.fallow/
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
